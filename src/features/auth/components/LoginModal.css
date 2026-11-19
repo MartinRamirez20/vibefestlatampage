@@ -1,0 +1,109 @@
+/* LoginModal.css */
+.auth-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 60; /* por encima de topbar (30) y tabbar (40) */
+  display: grid;
+  place-items: center;
+  padding: 20px;
+  background: rgba(40, 30, 20, 0.55);
+  backdrop-filter: blur(4px);
+}
+
+.auth-modal {
+  position: relative;
+  width: 100%;
+  max-width: 400px;
+  padding: 32px 28px 24px;
+  background: var(--white);
+  border: 2px solid var(--ink);
+  border-radius: 24px;
+  box-shadow: 6px 6px 0 var(--ink);
+}
+
+.auth-modal__close {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: 0;
+  background: none;
+  color: var(--ink);
+  font-size: 26px;
+  line-height: 1;
+  transition: background 0.2s;
+}
+.auth-modal__close:hover { background: var(--line); }
+
+.auth-modal__title {
+  margin: 0 0 6px;
+  font-family: var(--font-display);
+  font-size: 26px;
+  color: var(--ink);
+}
+.auth-modal__subtitle {
+  margin: 0 0 20px;
+  font-size: 14px;
+  color: var(--ink-soft);
+}
+
+.auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+.auth-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--ink-soft);
+}
+.auth-field input {
+  height: 44px;
+  padding: 0 14px;
+  border: 2px solid var(--line);
+  border-radius: 14px;
+  background: var(--white);
+  font: inherit;
+  font-weight: 500;
+  color: var(--ink);
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+.auth-field input:focus {
+  outline: none;
+  border-color: var(--ink);
+  box-shadow: 0 0 0 3px var(--sun);
+}
+
+.auth-submit {
+  height: 46px;
+  margin-top: 6px;
+  border: 2px solid var(--ink);
+  border-radius: 999px;
+  background: var(--sun);
+  color: var(--ink);
+  font-weight: 700;
+  transition: transform 0.15s;
+}
+.auth-submit:hover { transform: translateY(-1px); }
+.auth-submit:active { transform: translateY(1px); }
+
+.auth-modal__switch {
+  margin: 18px 0 0;
+  text-align: center;
+  font-size: 14px;
+  color: var(--ink-soft);
+}
+.auth-modal__switch button {
+  background: none;
+  border: 0;
+  padding: 0;
+  font-weight: 700;
+  color: var(--ink);
+  text-decoration: underline;
+  cursor: pointer;
+}

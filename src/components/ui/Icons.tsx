@@ -1,4 +1,17 @@
-export type IconName = 'plane' | 'fork' | 'bag' | 'bed' | 'car' | 'moon' | 'check' | 'home' | 'ticket' | 'tag' | 'user' | 'bell';
+export type IconName =
+  | 'plane'
+  | 'fork'
+  | 'bag'
+  | 'bed'
+  | 'car'
+  | 'moon'
+  | 'check'
+  | 'home'
+  | 'ticket'
+  | 'tag'
+  | 'user'
+  | 'bell'
+  | 'settings';
 
 const paths: Record<IconName, string> = {
   plane: 'M3 13.5 21 5.5l-6.5 15-2-7-7-2Z',
@@ -13,6 +26,7 @@ const paths: Record<IconName, string> = {
   tag: 'M3 12V4h8l10 10-8 8ZM7.5 8h.01',
   user: 'M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8ZM4 21a8 8 0 0 1 16 0',
   bell: 'M6 9a6 6 0 0 1 12 0c0 6 2 7 2 7H4s2-1 2-7ZM10 20a2 2 0 0 0 4 0',
+  settings: 'M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.09a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2ZM12 9a3 3 0 1 0 0 6 3 3 0 0 0 0-6Z',
 };
 
 export function Icon({ name, className }: { name: IconName; className?: string }) {

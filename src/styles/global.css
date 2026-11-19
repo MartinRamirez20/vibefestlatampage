@@ -17,14 +17,23 @@
 }
 
 * { box-sizing: border-box; }
+
+html, body, #root {
+  width: 100%;
+  max-width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
 body { 
-  margin: 0; 
+  display: block;
   background: var(--paper); 
   color: var(--ink); 
   font-family: var(--font-body); 
   line-height: 1.5; 
   -webkit-font-smoothing: antialiased; 
 }
+
 h1, h2, h3, p, ul, ol { margin: 0; padding: 0; }
 h1, h2, h3 { font-family: var(--font-display); font-weight: 400; line-height: 1.08; }
 ul, ol { list-style: none; }
