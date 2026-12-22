@@ -19,24 +19,23 @@
 .topbar__inner {
   max-width: 1200px;
   margin: 0 auto;
-  padding: 10px 20px;
+  padding: 10px 12px; /* compacto: marca y sesión deben caber en 360px */
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 16px;
+  gap: 8px;
 }
 
 /* Nivel 1: Marca + Iniciar sesión / Registrarse */
 .brand { 
   font-family: var(--font-display); 
-  font-size: 17px; 
+  font-size: 15px; 
   letter-spacing: 0.03em; 
   flex-shrink: 0; 
 }
 .topbar__auth {
   display: flex;
   align-items: center;
-  gap: 4px;
 }
 
 /* Nivel 2: Secciones + Configuración (oculto en móvil porque ya existe .tabbar) */
@@ -59,7 +58,7 @@
   background: none; 
   border: 0; 
   height: 36px;
-  padding: 0 12px; 
+  padding: 0 8px; 
   border-radius: 999px; 
   font-size: 13px;
   font-weight: 600; 
@@ -129,6 +128,8 @@
   .app-shell { padding-bottom: 0; }
   .tabbar { display: none; }
   .topbar__bottom { display: block; }
+  .topbar__inner { padding: 10px 20px; gap: 16px; }
+  .topbar__auth { gap: 4px; }
   .brand { font-size: 20px; }
   .topbar__links button,
   .topbar__auth button {
