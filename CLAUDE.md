@@ -179,8 +179,6 @@ actualizar esta sección:
    `viewport-fit=cover`.
 3. **Fuentes**: cargar Archivo desde `index.html` (preconnect) o auto-hospedarlas
    para que funcionen offline, en lugar de `@import` en CSS.
-4. **Barra inferior móvil (`.tabbar`)**: el CSS existe pero el markup aún no está
-   en `AppShell`; debe reutilizar el mismo array `tabs`.
 
 ## Checklist antes de abrir un PR
 

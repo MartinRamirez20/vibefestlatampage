@@ -60,6 +60,15 @@ export default function AppShell({ children }: AppShellProps) {
       </main>
 
       {/* ---------- BARRA INFERIOR (Móvil) ---------- */}
+      <nav className="tabbar" aria-label="Navegación principal">
+        {tabs.map((t) => (
+          <button key={t.label} type="button" className={t.active ? 'is-active' : ''}>
+            <Icon name={t.icon} />
+            <span>{t.label}</span>
+          </button>
+        ))}
+      </nav>
+
       <LoginModal mode={authMode} onClose={closeAuth} onModeChange={setAuthMode} />
     </div>
   );
